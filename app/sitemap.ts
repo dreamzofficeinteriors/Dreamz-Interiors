@@ -5,11 +5,12 @@ import { projectsData } from "@/content/projects";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://dreamzworkspaces.com";
+  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://dreamzinteriorspune.in";
   const now = new Date();
 
   const staticPages = [
     "",
+    "/commercial-interiors-pune",
     "/solutions",
     "/projects",
     "/process",
@@ -22,7 +23,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${siteUrl}${route}`,
     lastModified: now,
     changeFrequency: "weekly" as const,
-    priority: route === "" ? 1.0 : route.startsWith("/solutions") || route.startsWith("/projects") ? 0.8 : 0.6,
+    priority:
+      route === ""
+        ? 1.0
+        : route === "/commercial-interiors-pune"
+        ? 0.95
+        : route.startsWith("/solutions") || route.startsWith("/projects")
+        ? 0.85
+        : 0.65,
   }));
 
   const solutionPages = solutionsData.map((sol) => ({
@@ -41,4 +49,3 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...staticPages, ...solutionPages, ...projectPages];
 }
-

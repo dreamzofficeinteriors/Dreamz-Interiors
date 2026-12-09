@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { TransitionLink } from "@/components/PageTransition";
 import Container from "@/components/Container";
 import { brandContent } from "@/content/brand";
@@ -15,10 +16,16 @@ export default function Footer() {
           <div className="md:col-span-5 space-y-4">
             <TransitionLink
               href="/"
-              className="inline-block font-heading text-2xl font-bold tracking-tight text-paper group"
+              className="inline-block bg-paper px-3.5 py-2 rounded-[2px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange"
+              aria-label={`${brandContent.legalName} Home`}
             >
-              <span>{brandContent.name}</span>
-              <span className="inline-block w-2 h-2 rounded-full bg-orange ml-1 translate-y-[-2px]" />
+              <Image
+                src="/placeholders/logo.png"
+                alt={brandContent.legalName}
+                width={140}
+                height={87}
+                className="h-10 w-auto object-contain"
+              />
             </TransitionLink>
 
             <p className="font-heading text-xl md:text-2xl font-medium tracking-tight text-paper/90 max-w-md">
@@ -68,6 +75,14 @@ export default function Footer() {
                   className="text-paper/80 hover:text-orange transition-colors"
                 >
                   Turnkey Handover
+                </TransitionLink>
+              </li>
+              <li>
+                <TransitionLink
+                  href="/commercial-interiors-pune"
+                  className="text-orange hover:underline transition-colors"
+                >
+                  Commercial Interiors in Pune
                 </TransitionLink>
               </li>
               <li>
@@ -158,7 +173,7 @@ export default function Footer() {
 
             <div className="pt-2 text-xs text-silver/60">
               <span className="block font-medium text-silver/80">Coverage:</span>
-              Pan-India Commercial Deployments
+              Pune HQ (PCMC / Baner / Kharadi) &amp; Pan-India
             </div>
           </div>
         </div>

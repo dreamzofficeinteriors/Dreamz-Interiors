@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Container, { Section } from "@/components/Container";
 import RevealTitle from "@/components/RevealTitle";
 import BridgeSection from "@/components/BridgeSection";
@@ -10,9 +11,19 @@ import PinnedHorizontalGallery from "@/components/PinnedHorizontalGallery";
 import PinnedProcess from "@/components/PinnedProcess";
 import CommitmentList from "@/components/CommitmentList";
 import CTABand from "@/components/CTABand";
+import { TransitionLink } from "@/components/PageTransition";
 import { homeContent } from "@/content/home";
 import { projectsData } from "@/content/projects";
 import { brandContent } from "@/content/brand";
+import { constructMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = constructMetadata({
+  title: "Commercial Interiors & Office Furniture in Pune | Dreamz Interiors",
+  description:
+    "Leading commercial interiors, modular workstations, and turnkey office furniture partner in Pune (Chinchwad, Baner, Kharadi, Balewadi, Hinjewadi) & across India. 20,000+ workstations & 10 Lakh+ sq. ft. completed.",
+  path: "/",
+  absoluteTitle: true,
+});
 
 export default function HomePage() {
   return (
@@ -171,9 +182,18 @@ export default function HomePage() {
             ))}
           </div>
 
-          <div className="mt-8 text-center">
-            <p className="text-xs text-charcoal/50 font-mono">
+          <div className="mt-8 text-center space-y-2">
+            <p className="text-xs text-charcoal/55 font-mono">
               {homeContent.audience.note}
+            </p>
+            <p className="text-xs text-charcoal/70">
+              Looking for{" "}
+              <TransitionLink
+                href="/commercial-interiors-pune"
+                className="text-orange font-semibold hover:underline"
+              >
+                Commercial Interiors &amp; Modular Office Furniture in Pune →
+              </TransitionLink>
             </p>
           </div>
         </Container>

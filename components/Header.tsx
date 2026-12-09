@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import Image from "next/image";
 import { TransitionLink } from "@/components/PageTransition";
 import { usePathname } from "next/navigation";
 import Container from "@/components/Container";
@@ -47,19 +48,20 @@ export default function Header() {
         }`}
       >
         <Container className="flex items-center justify-between">
-          {/* Logo / Brand Name */}
+          {/* Logo / Brand Mark */}
           <TransitionLink
             href="/"
-            className="group flex items-baseline gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange focus-visible:ring-offset-2 rounded-[2px] flex-shrink-0"
-            aria-label={`${brandContent.name} Home`}
+            className="group flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange focus-visible:ring-offset-2 rounded-[2px] flex-shrink-0"
+            aria-label={`${brandContent.legalName} — Commercial Interiors in Pune`}
           >
-            <span className="font-heading text-2xl md:text-3xl font-bold tracking-tight text-charcoal flex items-center gap-1.5">
-              <span>{brandContent.name}</span>
-              <span className="inline-block w-2 h-2 rounded-full bg-orange translate-y-[-2px]" />
-            </span>
-            <span className="hidden xl:inline-block font-sans text-xs uppercase tracking-wider text-charcoal/60 font-medium border-l border-charcoal/20 pl-2">
-              Workspaces
-            </span>
+            <Image
+              src="/placeholders/logo.png"
+              alt={brandContent.legalName}
+              width={160}
+              height={99}
+              priority
+              className="h-10 md:h-12 w-auto object-contain"
+            />
           </TransitionLink>
 
           {/* Desktop Navigation */}

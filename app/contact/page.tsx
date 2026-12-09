@@ -8,9 +8,9 @@ import { brandContent } from "@/content/brand";
 import { constructMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = constructMetadata({
-  title: "Contact Dreamz — Start Your Workspace Project",
+  title: "Contact Dreamz Interiors Pune — Start Your Workspace Project",
   description:
-    "Contact Dreamz for commercial furniture, modular desks, or turnkey fit-outs across India. AI-assisted phone line, WhatsApp, or request a callback.",
+    "Contact Dreamz Interiors in Chinchwad, Pune for commercial interiors, modular workstations, or turnkey office fit-outs across Pune & India. Call +91 7498 061 700 or request a callback.",
   path: "/contact",
 });
 

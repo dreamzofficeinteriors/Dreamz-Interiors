@@ -8,9 +8,9 @@ import { homeContent } from "@/content/home";
 import { constructMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = constructMetadata({
-  title: "Commercial Workspace Solutions",
+  title: "Commercial Interiors & Office Solutions in Pune",
   description:
-    "Explore Dreamz's 3 core solution lines: Commercial Furniture, Modular Systems, and Turnkey Handover. Planned, delivered, and assembled across India.",
+    "Explore Dreamz Interiors' 3 solution lines in Pune & Pan-India: Commercial Office Furniture, Modular Workstations, and Turnkey Workspace Handover.",
   path: "/solutions",
 });
 

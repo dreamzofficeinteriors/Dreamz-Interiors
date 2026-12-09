@@ -1,32 +1,51 @@
 import type { Metadata } from "next";
 import { brandContent } from "@/content/brand";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://dreamzinteriorspune.com";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://dreamzinteriorspune.in";
+
+const defaultKeywords = [
+  "commercial interiors in Pune",
+  "commercial interior designers in Pune",
+  "office interiors Pune",
+  "office furniture in Pune",
+  "modular workstations Pune",
+  "turnkey office interiors Pune",
+  "corporate office interiors Chinchwad PCMC",
+  "commercial furniture Baner Kharadi Hinjewadi",
+  "Dreamz Interiors Pune",
+];
 
 export function constructMetadata({
   title,
   description,
   path = "",
   image = "/placeholders/og-cover.jpg",
+  keywords,
+  absoluteTitle = false,
 }: {
   title?: string;
   description?: string;
   path?: string;
   image?: string;
+  keywords?: string[];
+  absoluteTitle?: boolean;
 } = {}): Metadata {
-  const fullTitle = title
-    ? `${title} | ${brandContent.name}`
-    : `${brandContent.name} — ${brandContent.tagline}`;
+  const fullTitle = absoluteTitle && title
+    ? title
+    : title
+    ? `${title} | ${brandContent.legalName}`
+    : `Commercial Interiors & Office Furniture in Pune | ${brandContent.legalName}`;
 
   const metaDescription =
     description ||
-    `${brandContent.descriptor}. 200+ projects completed across India. Planned, delivered and assembled under single accountability.`;
+    `Dreamz Interiors delivers commercial interiors, modular workstations, and turnkey office furniture in Pune (Chinchwad, Baner, Kharadi, Balewadi, Hinjewadi) & across India. 20,000+ workstations & 10 Lakh+ sq. ft. completed.`;
 
   const canonicalUrl = `${siteUrl}${path}`;
 
   return {
     title: fullTitle,
     description: metaDescription,
+    keywords: keywords || defaultKeywords,
     metadataBase: new URL(siteUrl),
     alternates: {
       canonical: canonicalUrl,
@@ -35,7 +54,7 @@ export function constructMetadata({
       title: fullTitle,
       description: metaDescription,
       url: canonicalUrl,
-      siteName: brandContent.name,
+      siteName: brandContent.legalName,
       locale: "en_IN",
       type: "website",
       images: [
@@ -43,7 +62,7 @@ export function constructMetadata({
           url: image,
           width: 1200,
           height: 630,
-          alt: `${brandContent.name} — ${brandContent.descriptor}`,
+          alt: `${brandContent.legalName} — Commercial Interiors & Modular Workspaces in Pune`,
         },
       ],
     },
@@ -70,22 +89,72 @@ export function constructMetadata({
 export function generateOrganizationSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": ["Organization", "LocalBusiness", "ProfessionalService"],
+    "@id": `${siteUrl}/#organization`,
     name: brandContent.legalName,
     alternateName: brandContent.name,
     url: siteUrl,
     logo: `${siteUrl}/placeholders/logo.png`,
-    description: brandContent.positioning,
+    image: `${siteUrl}/placeholders/og-cover.jpg`,
+    description:
+      "Commercial interiors, modular office workstations, executive cabin furniture, and turnkey workspace solutions in Pune and across India. 20,000+ workstations delivered and 10 Lakh+ sq. ft. completed.",
     slogan: brandContent.tagline,
-    areaServed: {
-      "@type": "Country",
-      name: "India",
+    email: "dreamzinteriorspune@gmail.com",
+    telephone: process.env.NEXT_PUBLIC_PHONE_NUMBER || "+917498061700",
+    priceRange: "$$",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Techno Center, PCMC Link Rd., Behind Gawade Petrol Pump, Chinchwad",
+      addressLocality: "Pune",
+      addressRegion: "Maharashtra",
+      postalCode: "411033",
+      addressCountry: "IN",
     },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 18.634,
+      longitude: 73.791,
+    },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+        ],
+        opens: "10:00",
+        closes: "18:30",
+      },
+    ],
+    areaServed: [
+      { "@type": "City", name: "Pune" },
+      { "@type": "City", name: "Pimpri-Chinchwad" },
+      { "@type": "Place", name: "Baner, Pune" },
+      { "@type": "Place", name: "Kharadi, Pune" },
+      { "@type": "Place", name: "Balewadi, Pune" },
+      { "@type": "Place", name: "Hinjewadi, Pune" },
+      { "@type": "Place", name: "Magarpatta, Pune" },
+      { "@type": "City", name: "Mumbai" },
+      { "@type": "City", name: "Navi Mumbai" },
+      { "@type": "City", name: "Noida" },
+      { "@type": "City", name: "New Delhi" },
+      { "@type": "City", name: "Kolkata" },
+      { "@type": "City", name: "Hyderabad" },
+      { "@type": "City", name: "Bengaluru" },
+      { "@type": "Country", name: "India" },
+    ],
     knowsAbout: [
-      "Commercial Furniture",
-      "Modular Workstations",
-      "Turnkey Workspace Fit-outs",
-      "Ergonomic Seating",
+      "Commercial Interiors in Pune",
+      "Modular Office Workstations",
+      "Commercial Office Furniture",
+      "Turnkey Workspace Fit-Outs",
+      "Cabin & MD Tables",
+      "Conference & Boardroom Tables",
+      "Training Tables & Reception Counters",
       "Office Space Planning",
     ],
     contactPoint: {
@@ -93,8 +162,7 @@ export function generateOrganizationSchema() {
       telephone: process.env.NEXT_PUBLIC_PHONE_NUMBER || "+917498061700",
       contactType: "customer service",
       areaServed: "IN",
-      availableLanguage: ["English", "Hindi"],
+      availableLanguage: ["English", "Hindi", "Marathi"],
     },
   };
 }
-

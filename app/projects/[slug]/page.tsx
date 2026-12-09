@@ -46,19 +46,19 @@ export default async function CaseStudyDetailPage({ params }: CaseStudyPageProps
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: process.env.NEXT_PUBLIC_SITE_URL || "https://dreamzworkspaces.com",
+        item: process.env.NEXT_PUBLIC_SITE_URL || "https://dreamzinteriorspune.in",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Projects",
-        item: `${process.env.NEXT_PUBLIC_SITE_URL || "https://dreamzworkspaces.com"}/projects`,
+        item: `${process.env.NEXT_PUBLIC_SITE_URL || "https://dreamzinteriorspune.in"}/projects`,
       },
       {
         "@type": "ListItem",
         position: 3,
         name: project.title,
-        item: `${process.env.NEXT_PUBLIC_SITE_URL || "https://dreamzworkspaces.com"}/projects/${project.slug}`,
+        item: `${process.env.NEXT_PUBLIC_SITE_URL || "https://dreamzinteriorspune.in"}/projects/${project.slug}`,
       },
     ],
   };

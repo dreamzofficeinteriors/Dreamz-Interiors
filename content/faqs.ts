@@ -63,5 +63,19 @@ export const faqsContent: FAQItem[] = [
       "Yes. A significant portion of our 200+ projects are for commercial developers preparing speculative suites, display floors, and tenant amenities that need rapid, dependable delivery without coordinating fragmented vendors.",
     category: "services",
   },
+  {
+    id: "commercial-interiors-pune",
+    question: "Do you handle commercial interiors and office furniture across all areas of Pune?",
+    answer:
+      "Yes. Headquartered in Chinchwad (PCMC), Dreamz Interiors executes commercial interiors, modular workstation systems, and turnkey office fit-outs across all Pune commercial and IT corridors—including Baner (One Place, 1,500 workstations), Balewadi (Antaya, 12 floors), Kharadi (Al Monte, 20,000 sq. ft.), Hinjewadi, Kalyani Nagar, Magarpatta, Viman Nagar, and Pimpri-Chinchwad.",
+    category: "general",
+  },
+  {
+    id: "pune-furniture-range",
+    question: "What office furniture and modular systems do Dreamz Interiors supply?",
+    answer:
+      "We supply and assemble all types of modular office furniture: Cabin Tables, MD Tables, Conference & Boardroom Tables, Meeting Tables, Reception Counters, Training Tables, Straight & Curvilinear Workstations (with Aluminium Frame Soft Board, Acrylic, Marker & Soft Board, Soft Board Divider, and Sandwich Glass Panels), Mobile Pedestals, Storages, and Lockers.",
+    category: "services",
+  },
 ];
 
