@@ -173,10 +173,10 @@ export default function PinnedHorizontalGallery({
                 Pan-India Reach
               </span>
               <h3 className="font-heading text-2xl font-bold text-paper">
-                10,000+ Workstations &amp; 5 Lakh+ Sq. Ft. Delivered
+                20,000+ Workstations &amp; 10 Lakh+ Sq. Ft. Completed
               </h3>
               <p className="text-xs text-silver leading-relaxed">
-                From 14-floor institutional towers in Navi Mumbai to multi-city IT &amp; coworking hubs in Pune, Noida, Kolkata, and Hyderabad.
+                From 4 floors at Empire Tower Airoli and 3 floors at One Place Baner to 14-floor institutional towers and multi-city IT &amp; coworking hubs across India.
               </p>
             </div>
             <div className="pt-6">

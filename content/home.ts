@@ -50,17 +50,17 @@ export const homeContent = {
   statBar: [
     {
       id: "workstations",
-      value: "10,000+",
-      numericValue: 10000,
+      value: "20,000+",
+      numericValue: 20000,
       suffix: "+",
       label: "Workstations delivered",
-      description: "Across 200+ corporate, IT campus, and institutional projects.",
+      description: "Across 200+ corporate, IT campus, and institutional deployments across India.",
     },
     {
       id: "sqft",
-      value: "5 Lakh+",
-      label: "Sq. ft. furnished",
-      description: "Modular desking, executive cabins, conference rooms & storages.",
+      value: "10 Lakh+",
+      label: "Sq. ft. completed",
+      description: "Modular desking, executive cabins, conference rooms & turnkey fit-outs.",
     },
     {
       id: "geography",

@@ -79,14 +79,15 @@ Fill in any remaining blanks below (completed items from your portfolio PDF & pr
 ## 4. Project Case Studies & Client List — [POPULATED FROM PORTFOLIO]
 *(Files: `content/projects.ts`, `app/projects/page.tsx`)*
 
-- [x] **Scale Metrics Updated:** `10,000+ Workstations Delivered` & `5 Lakh+ Sq. Ft. Furnished`
+- [x] **Scale Metrics Updated:** `20,000+ Workstations Delivered` across India & `10 Lakh+ Sq. Ft. Completed`
 - [x] **Case Studies Updated with Real Projects:**
   - `project-01`: **MPSC Office** — 14-floor building at Belapur, Navi Mumbai
   - `project-02`: **Antaya** — 12-floor IT building at Balewadi, Pune
   - `project-03`: **Sprint Work Spaces** — 2 floors (15,000 sq. ft.) at Noida & 2-floor office at Kolkata
   - `project-04`: **Al Monte IT Office** — 20,000 sq. ft. IT office at Kharadi, Pune
-  - `project-05`: **TCS IT Office** — Empire IT Park, Airoli, Navi Mumbai
+  - `project-05`: **Empire Tower, Airoli** — 4 floors, 400 workstations each floor (1,600 workstations)
   - `project-06`: **AET Laboratories** — 3-floor corporate building at Hyderabad
+  - `project-07`: **One Place, Baner** — 3 floors, 500 workstations each floor (1,500 workstations)
 - [x] **Additional Key Projects & Satisfied Clients Listed on `/projects`:**
   - `Whitehills Limited` (3 floors, 10,000 sq. ft. each), `Xolopak` (10,000 sq. ft., Pune), `Drone Acharya Aerial Innovations`, `Shore wise Consulting Pvt. Ltd.`, `Crescendo Worldwide`, `Monarch Workspace`, `Rubic Tech Spaces LLP`, `Reliable TechPark, Airoli`.
 - [ ] **Optional Extra Details per Case Study (seat counts / delivery timelines / photography mapping):**

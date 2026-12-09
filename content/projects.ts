@@ -78,9 +78,14 @@ export const keyProjectsHighlight: KeyProjectHighlight[] = [
     location: "Noida",
   },
   {
-    name: "TCS IT Office",
-    scope: "Enterprise IT office at Empire IT Park",
-    location: "Airoli, Navi Mumbai",
+    name: "Empire Tower (TCS IT Office)",
+    scope: "4 floors, 400 workstations each floor (1,600 workstations)",
+    location: "Empire Tower, Airoli, Navi Mumbai",
+  },
+  {
+    name: "One Place, Baner",
+    scope: "3 floors, 500 workstations each floor (1,500 workstations)",
+    location: "Baner, Pune",
   },
   {
     name: "AET Laboratories",
@@ -386,27 +391,27 @@ export const projectsData: CaseStudy[] = [
   {
     id: "project-05",
     slug: "tcs-empire-it-park-airoli-mumbai",
-    title: "TCS IT Office — Empire IT Park",
+    title: "Empire Tower, Airoli — 4-Floor Enterprise Fit-Out",
     category: "modular",
     categoryLabel: "Modular Systems",
-    clientType: "TCS IT Office",
-    location: "Empire IT Park, Airoli, Navi Mumbai",
-    featured: false,
+    clientType: "Enterprise IT Workspace (Empire Tower)",
+    location: "Empire Tower, Airoli, Navi Mumbai",
+    featured: true,
     deliverables: [
-      "Enterprise Workstations",
+      "1,600 Modular Workstations",
       "Wire Raceways",
       "Acoustic Divider Panels",
       "Meeting Tables",
-      "Pedestals",
+      "Lockable Pedestals",
     ],
     metrics: [
       {
-        value: "Airoli",
-        label: "Empire IT Park, Navi Mumbai",
+        value: "1,600",
+        label: "Workstations (4 Floors × 400 Each)",
       },
       {
-        value: "Enterprise",
-        label: "IT Campus Standards",
+        value: "4 Floors",
+        label: "Empire Tower, Airoli",
       },
       {
         value: "1-Year",
@@ -415,31 +420,94 @@ export const projectsData: CaseStudy[] = [
     ],
     brief: {
       overview:
-        "Enterprise modular workstation and office furniture execution for the TCS IT Office at Empire IT Park, Airoli, Navi Mumbai—built to strict corporate durability and cable management standards.",
-      spaceDetails: "Enterprise IT campus floor plate at Empire IT Park",
-      headcountTarget: "Enterprise IT & delivery engineering teams",
+        "Large-scale modular workstation deployment across 4 floors at Empire Tower, Airoli, Navi Mumbai—delivering 400 workstations on each floor (1,600 total) engineered for corporate durability and structured cable management.",
+      spaceDetails: "4 floors at Empire Tower, Airoli (400 workstations per floor)",
+      headcountTarget: "1,600 enterprise IT & operations team members",
     },
     challenge: {
       summary:
-        "Delivering inside a major IT SEZ/campus environment with strict freight gate scheduling, safety norms, and zero-tolerance finish inspection.",
+        "Executing 400 precision workstation builds per floor across 4 consecutive floors inside a major IT campus with strict freight gate scheduling and finish inspection.",
       keyPoints: [
-        "Coordinating campus dock passes and off-peak freight elevator slots at Empire IT Park",
-        "Strict adherence to structural stability, cable tray clearance, and edge-banding tolerances",
+        "Coordinating campus dock passes and off-peak freight elevator slots across 4 floors at Empire Tower",
+        "Maintaining uniform bay alignment, cable tray clearance, and edge-banding tolerances across 1,600 stations",
       ],
     },
     whatWeDid: {
       summary:
-        "Executed scheduled batch deliveries and precision assembly of heavy-duty modular workstations, acoustic partition panels, pedestals, and collaborative meeting tables.",
+        "Executed floor-by-floor batch deliveries and precision assembly of 400 modular workstations per floor, paired with acoustic partition panels, pedestals, and collaborative meeting tables.",
       executionPoints: [
-        "Supplied standardized modular desk frames with integrated under-desk wire raceways",
-        "Supervised complete on-site levelling, fastener torque checks, and floor cleanup",
+        "Supplied 1,600 standardized modular workstations with integrated under-desk wire raceways",
+        "Supervised complete on-site laser levelling, fastener torque checks, and floor cleanup across all 4 levels",
       ],
     },
     outcome: {
       summary:
-        "Delivered a compliant, enterprise-grade IT workspace floor at Empire IT Park ready for immediate team onboarding.",
+        "Delivered all 4 floors (1,600 workstations) at Empire Tower, Airoli ready for immediate enterprise IT commissioning.",
       keyPoints: [
-        "Passed campus facility safety and finish inspections on schedule",
+        "All 4 floors handed over on committed schedule with zero punch-list backlog",
+        "Backed by Dreamz 1-year direct warranty coverage",
+      ],
+    },
+    warrantyNote:
+      "Covered under Dreamz 1-year warranty. Water and fire damage are not covered.",
+  },
+  {
+    id: "project-07",
+    slug: "one-place-baner-pune",
+    title: "One Place, Baner — 1,500 Workstation Rollout",
+    category: "modular",
+    categoryLabel: "Modular Systems",
+    clientType: "Commercial Corporate Campus (One Place)",
+    location: "Baner, Pune",
+    featured: true,
+    deliverables: [
+      "1,500 Modular Workstations",
+      "Cabin & MD Tables",
+      "Conference Tables",
+      "Lockable Pedestals",
+      "Wire Management Trays",
+    ],
+    metrics: [
+      {
+        value: "1,500",
+        label: "Workstations (3 Floors × 500 Each)",
+      },
+      {
+        value: "3 Floors",
+        label: "One Place, Baner, Pune",
+      },
+      {
+        value: "1-Year",
+        label: "Direct Warranty Coverage",
+      },
+    ],
+    brief: {
+      overview:
+        "High-density modular workstation and commercial furniture deployment across 3 floors at One Place, Baner, Pune—installing 500 workstations per floor (1,500 total) with integrated cable routing and storage.",
+      spaceDetails: "3 floors at One Place, Baner (500 workstations per floor)",
+      headcountTarget: "1,500 corporate & technology professionals across 3 levels",
+    },
+    challenge: {
+      summary:
+        "Synchronizing high-volume component staging, vertical transport, and precision assembly for 500 workstations on every floor without site congestion.",
+      keyPoints: [
+        "Floor-zoned kitting and dispatch for 1,500 workstations, pedestals, and divider panels",
+        "Maintaining crisp sightlines, uniform desk spacing, and clean floor-to-desk power routing across 500-seat bays",
+      ],
+    },
+    whatWeDid: {
+      summary:
+        "Planned and executed a synchronized 3-floor installation at One Place, Baner—supplying 500 modular workstations per floor alongside cabin tables, conference rooms, and storage pedestals.",
+      executionPoints: [
+        "Staged pre-labelled floor batches directly to Baner for rapid room-by-room assembly",
+        "Aligned structural frames, divider panels, wire raceways, and lockable pedestals across all 1,500 seats",
+      ],
+    },
+    outcome: {
+      summary:
+        "All 3 floors at One Place, Baner handed over complete with 1,500 operational workstations under single-point accountability.",
+      keyPoints: [
+        "Uniform 500-workstation layout standards replicated cleanly across every floor",
         "Backed by Dreamz 1-year direct warranty coverage",
       ],
     },

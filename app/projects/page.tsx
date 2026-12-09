@@ -12,9 +12,9 @@ import {
 import { constructMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = constructMetadata({
-  title: "Commercial Projects & Case Studies (10,000+ Workstations Delivered)",
+  title: "Commercial Projects & Case Studies (20,000+ Workstations Delivered)",
   description:
-    "Explore Dreamz Interiors case studies: 10,000+ workstations delivered and 5 Lakh+ sq. ft. furnished across Mumbai, Pune, Noida, Kolkata, Hyderabad, Bengaluru, and New Delhi.",
+    "Explore Dreamz Interiors case studies: 20,000+ workstations delivered and 10 Lakh+ sq. ft. completed across Mumbai, Pune, Noida, Kolkata, Hyderabad, Bengaluru, and New Delhi.",
   path: "/projects",
 });
 
@@ -29,7 +29,7 @@ export default function ProjectsPage() {
                 Track Record
               </span>
               <span className="text-xs font-mono text-charcoal/60">
-                10,000+ Workstations • 5 Lakh+ Sq. Ft. Furnished
+                20,000+ Workstations Delivered • 10 Lakh+ Sq. Ft. Completed
               </span>
             </div>
 

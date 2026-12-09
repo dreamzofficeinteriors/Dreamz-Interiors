@@ -19,7 +19,7 @@ export const aboutContent = {
     paragraphs: [
       "Commercial workspace delivery across India has historically been fragmented. Developers and corporate tenants found themselves negotiating between furniture factories, freight logistics handlers, and temporary site laborers—with nobody owning the final result.",
       "Dreamz Interiors—led by Mr. Prasad Khulge and Mrs. Manjiri P. Khulge out of Chinchwad, Pune—was established to eliminate that friction. Instead of manufacturing in-house, we built an agile procurement and execution network covering cabin & MD tables, conference & boardroom tables, training tables, modular workstations, pedestals, storages, and lockers.",
-      "With 10,000+ workstations delivered and 5 Lakh+ sq. ft. furnished across Mumbai, Pune, Noida, New Delhi, Kolkata, Hyderabad, and Bengaluru, our operating principle remains unchanged: the client brings the purpose and vision for the space; Dreamz takes full responsibility for delivering it on the floor.",
+      "With 20,000+ workstations delivered and 10 Lakh+ sq. ft. completed across Mumbai, Pune, Noida, New Delhi, Kolkata, Hyderabad, and Bengaluru, our operating principle remains unchanged: the client brings the purpose and vision for the space; Dreamz takes full responsibility for delivering it on the floor.",
     ],
     confirmFlag: "",
   },
@@ -97,12 +97,12 @@ export const aboutContent = {
   ] satisfies TeamPrinciple[],
   scale: {
     eyebrow: "Pan-India Scale",
-    title: "10,000+ workstations & 5 Lakh+ sq. ft. delivered.",
+    title: "20,000+ workstations & 10 Lakh+ sq. ft. completed.",
     description:
-      "From 14-floor institutional buildings in Navi Mumbai and 12-floor IT towers in Pune to multi-floor enterprise hubs across Noida, New Delhi, Kolkata, Hyderabad, and Bengaluru.",
+      "From 14-floor institutional buildings in Navi Mumbai, 4 floors at Empire Tower Airoli, and 3 floors at One Place Baner to multi-floor hubs across Noida, New Delhi, Kolkata, Hyderabad, and Bengaluru.",
     stats: [
-      { value: "10,000+", label: "Workstations Delivered" },
-      { value: "5 Lakh+", label: "Sq. Ft. Furnished" },
+      { value: "20,000+", label: "Workstations Delivered" },
+      { value: "10 Lakh+", label: "Sq. Ft. Completed" },
       { value: "Pan-India", label: "7+ Major Metro Hubs" },
       { value: "1 Year", label: "Direct Warranty" },
     ],
