@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: CaseStudyPageProps): Promise<
     title: `${project.title} — Case Study`,
     description: `${project.categoryLabel} deployment in ${project.location}. ${project.brief.overview}`,
     path: `/projects/${project.slug}`,
-    image: project.heroImage,
+    image: project.heroImage || "/placeholders/og-cover.jpg",
   });
 }
 
@@ -131,17 +131,45 @@ export default async function CaseStudyDetailPage({ params }: CaseStudyPageProps
               ))}
             </div>
 
-            {/* Hero Image */}
-            <div className="mt-12 relative aspect-[16/9] w-full rounded-[2px] overflow-hidden bg-stone border border-charcoal/15">
-              <Image
-                src={project.heroImage}
-                alt={project.title}
-                fill
-                priority
-                sizes="100vw"
-                className="object-cover"
-              />
-            </div>
+            {/* Hero Image (only if authentic site photo exists) OR Scope & Deliverables Summary Card */}
+            {project.heroImage ? (
+              <div className="mt-12 relative aspect-[16/9] w-full rounded-[2px] overflow-hidden bg-stone border border-charcoal/15">
+                <Image
+                  src={project.heroImage}
+                  alt={project.title}
+                  fill
+                  priority
+                  sizes="100vw"
+                  className="object-cover"
+                />
+              </div>
+            ) : (
+              <div className="mt-10 bg-charcoal text-paper rounded-[2px] p-6 sm:p-8 border border-charcoal/15 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div className="lg:col-span-5 space-y-2">
+                  <span className="text-xs uppercase tracking-widest font-semibold text-orange">
+                    Site Deployment Summary
+                  </span>
+                  <p className="text-sm text-silver leading-relaxed">
+                    {project.brief.overview}
+                  </p>
+                </div>
+                <div className="lg:col-span-7 space-y-3">
+                  <span className="text-xs font-mono uppercase tracking-wider text-silver/70 block">
+                    Scope &amp; Furniture Systems Delivered
+                  </span>
+                  <div className="flex flex-wrap gap-2">
+                    {project.deliverables.map((item) => (
+                      <span
+                        key={item}
+                        className="text-xs font-mono px-3 py-1.5 rounded-[2px] bg-paper/10 text-paper border border-paper/15"
+                      >
+                        {item}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
           </Container>
         </Section>
 
@@ -281,7 +309,7 @@ export default async function CaseStudyDetailPage({ params }: CaseStudyPageProps
         )}
 
         {/* Gallery Details */}
-        {project.galleryImages.length > 1 && (
+        {project.galleryImages && project.galleryImages.length > 1 && (
           <Section surface="paper">
             <Container>
               <div className="space-y-4 mb-8">

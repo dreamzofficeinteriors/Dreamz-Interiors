@@ -227,26 +227,53 @@ export default async function SolutionDetailPage({ params }: SolutionPageProps) 
               </Button>
             </div>
 
-            <div className="bg-paper border border-charcoal/10 rounded-[2px] overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <div className="lg:col-span-7 relative aspect-[16/10] w-full bg-stone">
-                <Image
-                  src={relatedProject.heroImage}
-                  alt={relatedProject.title}
-                  fill
-                  className="object-cover"
-                />
-              </div>
-              <div className="lg:col-span-5 p-6 lg:p-8 space-y-4">
-                <span className="text-xs font-mono text-charcoal/60">
-                  {relatedProject.location}
-                </span>
-                <h3 className="font-heading text-2xl font-bold text-charcoal">
-                  {relatedProject.title}
-                </h3>
-                <p className="text-sm text-charcoal/80 leading-relaxed">
-                  {relatedProject.brief.overview}
-                </p>
-                <div className="pt-2 border-t border-charcoal/10 flex items-baseline gap-4">
+            <div className="bg-paper border border-charcoal/10 rounded-[2px] overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+              {relatedProject.heroImage ? (
+                <div className="lg:col-span-7 relative aspect-[16/10] w-full bg-stone">
+                  <Image
+                    src={relatedProject.heroImage}
+                    alt={relatedProject.title}
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+              ) : (
+                <div className="lg:col-span-7 bg-charcoal text-paper p-6 sm:p-8 lg:p-10 flex flex-col justify-between space-y-6">
+                  <div className="space-y-3">
+                    <span className="text-xs uppercase tracking-wider font-semibold text-orange bg-orange/15 px-2.5 py-1 rounded-[2px] border border-orange/30 inline-block">
+                      {relatedProject.categoryLabel}
+                    </span>
+                    <div className="flex items-center gap-2 text-xs font-mono text-silver/70 pt-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-orange" />
+                      <span>{relatedProject.location}</span>
+                    </div>
+                    <h3 className="font-heading text-2xl sm:text-3xl font-bold text-paper">
+                      {relatedProject.title}
+                    </h3>
+                  </div>
+
+                  <div className="flex flex-wrap gap-2 pt-2 border-t border-paper/10">
+                    {relatedProject.deliverables.map((item) => (
+                      <span
+                        key={item}
+                        className="text-xs font-mono px-2.5 py-1 rounded-[2px] bg-paper/10 text-silver border border-paper/10"
+                      >
+                        {item}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+              <div className="lg:col-span-5 p-6 lg:p-8 flex flex-col justify-between space-y-6">
+                <div className="space-y-4">
+                  <span className="text-xs font-mono text-charcoal/60 block">
+                    {relatedProject.clientType}
+                  </span>
+                  <p className="text-sm text-charcoal/80 leading-relaxed">
+                    {relatedProject.brief.overview}
+                  </p>
+                </div>
+                <div className="pt-4 border-t border-charcoal/10 flex items-baseline gap-6">
                   {relatedProject.metrics[0] && (
                     <div>
                       <span className="font-heading text-3xl font-bold text-charcoal block">

@@ -16,8 +16,9 @@ export interface CaseStudy {
   location: string;
   locationConfirmFlag?: string;
   featured: boolean;
-  heroImage: string;
-  galleryImages: string[];
+  heroImage?: string;
+  galleryImages?: string[];
+  deliverables: string[];
   metrics: ProjectMetric[];
   brief: {
     overview: string;
@@ -131,11 +132,12 @@ export const projectsData: CaseStudy[] = [
     clientType: "Maharashtra Public Service Commission (MPSC)",
     location: "Belapur, Navi Mumbai",
     featured: true,
-    heroImage: "/placeholders/project-01.jpg",
-    galleryImages: [
-      "/placeholders/project-01.jpg",
-      "/placeholders/project-01-detail-1.jpg",
-      "/placeholders/project-01-detail-2.jpg",
+    deliverables: [
+      "Modular Workstations",
+      "Cabin & MD Tables",
+      "Conference Tables",
+      "Lockable Pedestals",
+      "Storages & Lockers",
     ],
     metrics: [
       {
@@ -195,11 +197,12 @@ export const projectsData: CaseStudy[] = [
     clientType: "Antaya (IT Commercial Building)",
     location: "Balewadi, Pune",
     featured: true,
-    heroImage: "/placeholders/project-02.jpg",
-    galleryImages: [
-      "/placeholders/project-02.jpg",
-      "/placeholders/project-02-detail-1.jpg",
-      "/placeholders/project-02-detail-2.jpg",
+    deliverables: [
+      "Straight Workstations",
+      "Curvilinear Desking",
+      "Aluminium Frame Panels",
+      "Sandwich Glass & Acrylic",
+      "Mobile Pedestals",
     ],
     metrics: [
       {
@@ -259,11 +262,12 @@ export const projectsData: CaseStudy[] = [
     clientType: "Sprint Work Spaces",
     location: "Noida & Kolkata",
     featured: true,
-    heroImage: "/placeholders/project-03.jpg",
-    galleryImages: [
-      "/placeholders/project-03.jpg",
-      "/placeholders/project-03-detail-1.jpg",
-      "/placeholders/project-03-detail-2.jpg",
+    deliverables: [
+      "Modular Workstations",
+      "Marker & Soft Board Panels",
+      "Reception Counters",
+      "Meeting Tables",
+      "Storages & Pedestals",
     ],
     metrics: [
       {
@@ -311,12 +315,6 @@ export const projectsData: CaseStudy[] = [
         "Delivered on committed handover milestones with full 1-year warranty coverage",
       ],
     },
-    turnkeyBeforeAfter: {
-      beforeImage: "/placeholders/project-03-before.jpg",
-      afterImage: "/placeholders/project-03.jpg",
-      caption:
-        "From initial site staging to a fully furnished, enterprise-ready multi-floor managed workspace.",
-    },
     warrantyNote:
       "Covered under Dreamz 1-year warranty. Water and fire damage are not covered.",
   },
@@ -329,10 +327,12 @@ export const projectsData: CaseStudy[] = [
     clientType: "IT Enterprise at Al Monte",
     location: "Kharadi, Pune",
     featured: true,
-    heroImage: "/placeholders/project-04.jpg",
-    galleryImages: [
-      "/placeholders/project-04.jpg",
-      "/placeholders/project-04-detail-1.jpg",
+    deliverables: [
+      "MD & Cabin Tables",
+      "Conference & Boardroom Tables",
+      "Training Tables",
+      "Acrylic Panel Workstations",
+      "Tall Storage Units",
     ],
     metrics: [
       {
@@ -392,10 +392,12 @@ export const projectsData: CaseStudy[] = [
     clientType: "TCS IT Office",
     location: "Empire IT Park, Airoli, Navi Mumbai",
     featured: false,
-    heroImage: "/placeholders/solution-modular.jpg",
-    galleryImages: [
-      "/placeholders/solution-modular.jpg",
-      "/placeholders/project-02-detail-1.jpg",
+    deliverables: [
+      "Enterprise Workstations",
+      "Wire Raceways",
+      "Acoustic Divider Panels",
+      "Meeting Tables",
+      "Pedestals",
     ],
     metrics: [
       {
@@ -453,10 +455,12 @@ export const projectsData: CaseStudy[] = [
     clientType: "AET Laboratories",
     location: "Hyderabad, Telangana",
     featured: false,
-    heroImage: "/placeholders/solution-commercial.jpg",
-    galleryImages: [
-      "/placeholders/solution-commercial.jpg",
-      "/placeholders/project-04-detail-1.jpg",
+    deliverables: [
+      "MD & Cabin Tables",
+      "Conference Tables",
+      "Modular Workstations",
+      "Training Tables",
+      "Lockers & Storages",
     ],
     metrics: [
       {

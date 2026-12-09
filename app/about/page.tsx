@@ -70,7 +70,7 @@ export default function AboutPage() {
 
       {/* 4. Section Bridge into Execution & Principles */}
       <BridgeSection
-        src="/placeholders/project-03.jpg"
+        src="/placeholders/solution-turnkey.jpg"
         alt="Dreamz Commercial Workspace Execution"
       >
         <div className="max-w-2xl text-center space-y-6">

@@ -97,21 +97,16 @@ Fill in any remaining blanks below (completed items from your portfolio PDF & pr
 ## 5. Visual & Photography Slots
 *(Directory: `public/placeholders/`)*
 
-### Primary Photos (Already Replaced & Live)
-- [x] `hero-poster.jpg` & `og-cover.jpg` — High-rise executive workstation floor
-- [x] `solution-commercial.jpg` & `project-04.jpg` — Modern Greenery-Filled Corporate Office
-- [x] `solution-modular.jpg` & `project-02.jpg` — Executive glass cabins and focus pods
-- [x] `solution-turnkey.jpg` & `project-03.jpg` — Biophilic architectural corridor
-- [x] `project-01.jpg` — Accor Indonesia Jakarta workspace
+### Primary Capability Showcase Photos (General Environment Banners)
+- [x] `hero-poster.jpg` & `og-cover.jpg` — Hero overview banner
+- [x] `solution-commercial.jpg` — Scroll Bridge & Commercial Furniture capability banner
+- [x] `solution-modular.jpg` — Modular Systems capability banner
+- [x] `solution-turnkey.jpg` — About Bridge & Turnkey Handover capability banner
 
-### Remaining Images to Replace (Attach photos or note "Keep as-is")
+### Case Study Photography (Optional — Currently Uses Image-Free Architectural Dossier Cards)
+*Named case studies (MPSC, Antaya, Sprint Work Spaces, Al Monte, TCS, AET Laboratories) intentionally omit outsourced imagery until authentic site-specific photographs are provided:*
 - [ ] **`logo.png`** — Official transparent PNG/SVG logo: **Provide File / Extract from PDF:** `______________`
-- [ ] **`project-01-detail-1.jpg`** — Project 01 Gallery Shot 2: **Provide Photo / Keep Current:** `______________`
-- [ ] **`project-01-detail-2.jpg`** — Project 01 Gallery Shot 3: **Provide Photo / Keep Current:** `______________`
-- [ ] **`project-02-detail-2.jpg`** — Project 02 Gallery Shot 3: **Provide Photo / Keep Current:** `______________`
-- [ ] **`project-03-before.jpg`** — Project 03 "Before" slider photo: **Provide Photo / Keep Current:** `______________`
-- [ ] **`project-03-detail-2.jpg`** — Project 03 Gallery Shot 3: **Provide Photo / Keep Current:** `______________`
-- [ ] **`project-04-detail-1.jpg`** — Project 04 Gallery Shot 2: **Provide Photo / Keep Current:** `______________`
+- [ ] **Authentic Site Photos (if available later)** — Upload per project slug (`mpsc`, `antaya`, `sprint-spaces`, `al-monte`, `tcs`, `aet-laboratories`): `______________`
 
 ---
 

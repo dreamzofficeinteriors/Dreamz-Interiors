@@ -2,7 +2,6 @@
 
 import React, { useRef } from "react";
 import { TransitionLink } from "@/components/PageTransition";
-import Image from "next/image";
 import Container from "@/components/Container";
 import Button from "@/components/Button";
 import RevealTitle from "@/components/RevealTitle";
@@ -49,25 +48,6 @@ export default function PinnedHorizontalGallery({
             },
           });
 
-          // Per-card inner parallax
-          const images = track.querySelectorAll<HTMLElement>("[data-parallax-img]");
-          images.forEach((img) => {
-            gsap.fromTo(
-              img,
-              { xPercent: -10 },
-              {
-                xPercent: 10,
-                ease: "none",
-                scrollTrigger: {
-                  trigger: container,
-                  start: "top top",
-                  end: () => `+=${getDistance()}`,
-                  scrub: 1,
-                },
-              }
-            );
-          });
-
           return () => {
             tween.kill();
           };
@@ -98,7 +78,7 @@ export default function PinnedHorizontalGallery({
         </div>
 
         <Button href="/projects" variant="secondary" size="md">
-          All 200+ Projects →
+          All Key Deployments →
         </Button>
       </Container>
 
@@ -114,34 +94,36 @@ export default function PinnedHorizontalGallery({
             return (
               <article
                 key={project.id}
-                className="group relative flex flex-col justify-between bg-stone/40 border border-charcoal/15 rounded-[2px] overflow-hidden w-full lg:w-[480px] xl:w-[520px] flex-shrink-0 hover:border-charcoal/40 transition-colors"
+                className="group relative flex flex-col justify-between bg-stone/35 border border-charcoal/15 rounded-[2px] overflow-hidden w-full lg:w-[460px] xl:w-[500px] flex-shrink-0 hover:border-charcoal/40 transition-colors"
               >
-                {/* Visual Frame */}
-                <div className="relative aspect-[16/11] w-full overflow-hidden bg-stone">
-                  <div
-                    data-parallax-img
-                    className="absolute inset-0 h-full w-full scale-110"
-                  >
-                    <Image
-                      src={project.heroImage}
-                      alt={project.title}
-                      fill
-                      sizes="(max-width: 1024px) 100vw, 520px"
-                      className="object-cover"
-                      priority={idx === 0}
-                    />
-                  </div>
-                  <div className="absolute top-4 left-4 z-10 flex gap-2">
-                    <span className="text-xs uppercase tracking-wider font-semibold text-charcoal bg-paper/90 backdrop-blur-sm px-2.5 py-1 rounded-[2px] border border-charcoal/10">
+                {/* Architectural Metric Header Band */}
+                <div className="bg-charcoal text-paper p-6 md:p-7 space-y-5 border-b border-charcoal/15">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs uppercase tracking-wider font-semibold text-orange bg-orange/15 px-2.5 py-1 rounded-[2px] border border-orange/30">
                       {project.categoryLabel}
                     </span>
+                    <span className="font-mono text-xs text-silver/60">
+                      0{idx + 1} / CASE STUDY
+                    </span>
                   </div>
+
+                  {primaryMetric && (
+                    <div className="pt-2">
+                      <span className="block font-heading text-4xl sm:text-5xl font-extrabold text-paper tracking-tight">
+                        {primaryMetric.value}
+                      </span>
+                      <span className="text-xs text-silver/80 mt-1 block">
+                        {primaryMetric.label}
+                      </span>
+                    </div>
+                  )}
                 </div>
 
                 {/* Content */}
                 <div className="p-6 md:p-8 flex flex-col justify-between flex-1 space-y-6">
                   <div className="space-y-3">
-                    <div className="flex items-center justify-between text-xs text-charcoal/60">
+                    <div className="flex items-center gap-2 text-xs font-mono text-charcoal/65">
+                      <span className="w-1.5 h-1.5 rounded-full bg-orange flex-shrink-0" />
                       <span>{project.location}</span>
                     </div>
 
@@ -152,27 +134,33 @@ export default function PinnedHorizontalGallery({
                       </TransitionLink>
                     </h3>
 
-                    <p className="text-sm text-charcoal/75 line-clamp-2 leading-relaxed">
+                    <p className="text-sm text-charcoal/75 line-clamp-3 leading-relaxed">
                       {project.brief.overview}
                     </p>
+
+                    {project.deliverables && project.deliverables.length > 0 && (
+                      <div className="pt-2 flex flex-wrap gap-1.5">
+                        {project.deliverables.slice(0, 3).map((item) => (
+                          <span
+                            key={item}
+                            className="text-[11px] font-mono text-charcoal/75 bg-paper border border-charcoal/10 px-2 py-0.5 rounded-[2px]"
+                          >
+                            {item}
+                          </span>
+                        ))}
+                      </div>
+                    )}
                   </div>
 
-                  {/* Metrics bar */}
-                  {primaryMetric && (
-                    <div className="border-t border-charcoal/10 pt-4 flex items-baseline justify-between">
-                      <div>
-                        <span className="block font-heading text-2xl font-bold text-charcoal tracking-tight">
-                          {primaryMetric.value}
-                        </span>
-                        <span className="text-xs text-charcoal/65">
-                          {primaryMetric.label}
-                        </span>
-                      </div>
-                      <span className="text-xs font-heading font-semibold uppercase tracking-wider text-charcoal group-hover:text-orange flex items-center gap-1 transition-colors">
-                        Case Study →
-                      </span>
-                    </div>
-                  )}
+                  {/* Footer Row */}
+                  <div className="border-t border-charcoal/10 pt-4 flex items-center justify-between gap-4">
+                    <span className="text-xs font-mono text-charcoal/60 truncate">
+                      {project.clientType}
+                    </span>
+                    <span className="text-xs font-heading font-semibold uppercase tracking-wider text-charcoal group-hover:text-orange flex items-center gap-1 transition-colors flex-shrink-0">
+                      Case Study →
+                    </span>
+                  </div>
                 </div>
               </article>
             );
