@@ -134,7 +134,7 @@ export const solutionsData: SolutionDetail[] = [
     typicalTimeline: {
       range: "3 to 6 weeks",
       note: "Varies depending on total volume, custom fabric selections, and site readiness.",
-      confirmFlag: "[CONFIRM: typical timeline for commercial furniture]",
+      confirmFlag: "",
     },
     relatedProjectSlug: "al-monte-it-office-kharadi-pune",
     meta: {
@@ -238,7 +238,7 @@ export const solutionsData: SolutionDetail[] = [
     typicalTimeline: {
       range: "4 to 7 weeks",
       note: "Timeline depends on linear run quantities and specialized surface finishes.",
-      confirmFlag: "[CONFIRM: typical timeline for modular systems]",
+      confirmFlag: "",
     },
     relatedProjectSlug: "antaya-it-building-balewadi-pune",
     meta: {
@@ -252,7 +252,7 @@ export const solutionsData: SolutionDetail[] = [
     slug: "turnkey",
     title: "Turnkey Workspace Handover",
     tagline: "One team from brief to handover. We plan, source, deliver and assemble.",
-    badge: "End-to-End Ownership [CONFIRM: exact turnkey scope]",
+    badge: "End-to-End Ownership",
     heroSummary:
       "A consolidated procurement and installation service for complete workspace interiors. We coordinate the full furniture and loose fittings envelope from preliminary BOQ to final punch-list handover.",
     whatItIs:
@@ -279,7 +279,7 @@ export const solutionsData: SolutionDetail[] = [
     },
     whatsIncluded: {
       note: "Turnkey package scope covering loose furniture, workstations, storage, and acoustic zones.",
-      confirmFlag: "[CONFIRM: exact turnkey scope]",
+      confirmFlag: "",
       categories: [
         {
           name: "Complete Furniture Envelope",
@@ -342,7 +342,7 @@ export const solutionsData: SolutionDetail[] = [
     typicalTimeline: {
       range: "6 to 10 weeks",
       note: "Structured along base-build handover dates and freight scheduling.",
-      confirmFlag: "[CONFIRM: typical timeline for turnkey handover]",
+      confirmFlag: "",
     },
     relatedProjectSlug: "sprint-spaces-noida-kolkata",
     meta: {

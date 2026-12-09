@@ -51,7 +51,7 @@ export const contactContent: ContactConfig = {
       "Answered by our AI voice assistant for immediate brief intake and designer callback scheduling.",
     isAiAssisted: true,
     aiNotice:
-      "Calls are answered by our AI assistant to capture your space requirements immediately, and may be recorded for quality and accurate specification handover. [CONFIRM: recording and consent wording with the business]",
+      "Calls are answered by our AI assistant to capture your space requirements immediately, and may be recorded for quality and accurate specification handover.",
     confirmFlag: "",
   },
   whatsapp: {
@@ -76,10 +76,10 @@ export const contactContent: ContactConfig = {
     confirmFlag: "",
   },
   hours: {
-    days: "Monday – Saturday ",
-    timeWindow: "9:30 AM – 6:30 PM IST ",
+    days: "Monday – Saturday",
+    timeWindow: "10:00 AM – 6:30 PM IST",
     aiAvailability: "AI Voice Line available 24/7 for requirement logging",
-    confirmFlag: "10am to 6:30pm",
+    confirmFlag: "",
   },
   form: {
     title: "Request a Project Callback",
@@ -94,7 +94,7 @@ export const contactContent: ContactConfig = {
     privacyNotice:
       "Your contact details will only be used to respond to your inquiry and scope your project. We never share your data with external advertisers.",
     aiConsentNote:
-      "By requesting a call, you agree that our AI voice assistant or a project lead may contact you at the provided number. [CONFIRM: consent wording]",
+      "By requesting a call, you agree that our AI voice assistant or a project lead may contact you at the provided number.",
   },
 };
 

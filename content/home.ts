@@ -115,7 +115,7 @@ export const homeContent = {
       id: "turnkey",
       slug: "turnkey",
       title: "Turnkey Handover",
-      tag: "Single Accountability [CONFIRM: exact turnkey scope]",
+      tag: "Single Accountability",
       summary:
         "One team from brief to handover. We plan, source, deliver and assemble.",
       bulletPoints: [
@@ -144,13 +144,13 @@ export const homeContent = {
       id: "schedule",
       title: "A committed schedule",
       body: "We set a delivery and assembly schedule at the start and keep you updated through handover.",
-      confirmFlag: "[CONFIRM: this reflects actual practice]",
+      confirmFlag: "",
     },
     {
       id: "poc",
       title: "One point of contact",
       body: "One team answers for the whole project. No vendor finger-pointing between transport, supply, and assembly.",
-      confirmFlag: "[CONFIRM: single point of contact practice]",
+      confirmFlag: "",
     },
     {
       id: "warranty",

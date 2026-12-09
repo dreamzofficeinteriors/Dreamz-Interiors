@@ -182,9 +182,6 @@ export default function Footer() {
             >
               Terms of Service
             </TransitionLink>
-            <span className="text-silver/40">
-              [CONFIRM: catalogue available?]
-            </span>
           </div>
         </div>
       </Container>

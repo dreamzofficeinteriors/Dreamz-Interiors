@@ -123,7 +123,7 @@ export const processContent = {
   guaranteeNote: {
     heading: "Our Commitment to Delivery",
     body: "We set a realistic delivery and assembly schedule at project kickoff and provide transparent milestone tracking throughout. We believe in honest accountability rather than exaggerated marketing promises.",
-    confirmFlag: "[CONFIRM: schedule commitment reflects actual practice]",
+    confirmFlag: "",
   },
 };
 

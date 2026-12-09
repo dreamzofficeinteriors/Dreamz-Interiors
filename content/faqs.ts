@@ -39,17 +39,15 @@ export const faqsContent: FAQItem[] = [
     id: "project-timeline",
     question: "How long does a typical project take?",
     answer:
-      "Most commercial furniture and modular workstation deployments take between 3 to 6 weeks from final BOQ approval to on-site assembly, while comprehensive turnkey projects typically range from 6 to 10 weeks depending on floor plate size and finish selections. [CONFIRM: exact typical timelines with operations team]",
+      "Most commercial furniture and modular workstation deployments take between 3 to 6 weeks from final BOQ approval to on-site assembly, while comprehensive turnkey projects typically range from 6 to 10 weeks depending on floor plate size and finish selections.",
     category: "operations",
-    confirmFlag: "[CONFIRM: typical timeline duration]",
   },
   {
     id: "minimum-project-size",
     question: "Is there a minimum project size or order value?",
     answer:
-      "We primarily focus on commercial and institutional workspaces—ranging from 20-seat branch offices to multi-floor 1,000+ workstation corporate campuses and developer amenity suites. Contact our team with your floor requirements to review feasibility. [CONFIRM: minimum project size]",
+      "We primarily focus on commercial and institutional workspaces—ranging from 20-seat branch offices to multi-floor 1,000+ workstation corporate campuses and developer amenity suites. Contact our team with your floor requirements to review feasibility.",
     category: "services",
-    confirmFlag: "[CONFIRM: minimum project size threshold]",
   },
   {
     id: "how-to-get-started",

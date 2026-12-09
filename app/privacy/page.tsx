@@ -37,7 +37,7 @@ export default function PrivacyPage() {
               <section className="space-y-3">
                 <RevealTitle as="h2" className="font-heading text-xl font-bold text-charcoal">2. AI Voice Line & Call Recording</RevealTitle>
                 <p>
-                  Calls made to our primary phone number are answered by an AI voice coordinator designed to record specification details accurately. Calls may be recorded and transcribed for quality assurance and handover to our project management team [CONFIRM: recording and consent wording with the business].
+                  Calls made to our primary phone number are answered by an AI voice coordinator designed to record specification details accurately. Calls may be recorded and transcribed for quality assurance and handover to our project management team.
                 </p>
               </section>
 
