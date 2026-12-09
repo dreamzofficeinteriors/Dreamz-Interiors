@@ -64,16 +64,16 @@ export const contactContent: ContactConfig = {
   email: {
     general: "dreamzinteriorspune@gmail.com",
     projects: "dreamzofficeinteriors@gmail.com",
-    confirmFlag: "[CONFIRM: official email addresses]",
+    confirmFlag: "",
   },
   office: {
     addressLines: [
-      "Dreamz Interiors Headquarters PUNE",
-      "Techno Center, Behind Gawade Petroleum, PCMC, Pune, Maharashtra 411033",
+      "Dreamz Interiors — Pune HQ",
+      "Techno Center, PCMC Link Rd., Behind Gawade Petrol Pump, Chinchwad, Pune - 411033",
     ],
-    cityStateZip: "Pune Maharashtra 411033",
+    cityStateZip: "Chinchwad, Pune - 411033",
     country: "India",
-    confirmFlag: "[CONFIRM: registered corporate office address]",
+    confirmFlag: "",
   },
   hours: {
     days: "Monday – Saturday ",

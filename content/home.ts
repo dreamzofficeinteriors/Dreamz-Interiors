@@ -49,25 +49,24 @@ export const homeContent = {
   },
   statBar: [
     {
-      id: "projects",
-      value: "200+",
-      numericValue: 200,
+      id: "workstations",
+      value: "10,000+",
+      numericValue: 10000,
       suffix: "+",
-      label: "Projects delivered",
-      description: "Across developer assets, tech campuses and regional offices.",
+      label: "Workstations delivered",
+      description: "Across 200+ corporate, IT campus, and institutional projects.",
+    },
+    {
+      id: "sqft",
+      value: "5 Lakh+",
+      label: "Sq. ft. furnished",
+      description: "Modular desking, executive cabins, conference rooms & storages.",
     },
     {
       id: "geography",
       value: "Pan-India",
       label: "Delivery reach",
-      description: "Coordinated logistics and assembly teams across major metros.",
-    },
-    {
-      id: "solutions",
-      value: "3",
-      numericValue: 3,
-      label: "Solution lines",
-      description: "Commercial furniture, modular workstations, and turnkey handover.",
+      description: "Mumbai, Pune, Noida, Kolkata, Hyderabad, Bengaluru & New Delhi.",
     },
     {
       id: "warranty",
@@ -195,7 +194,7 @@ export const homeContent = {
         ],
       },
     ] satisfies ClientProfile[],
-    note: "Client references and project photography shown with client consent. [CONFIRM: client logos approval]",
+    note: "Selected client references and key deployments across Mumbai, Pune, Noida, Kolkata, Hyderabad, Bengaluru & New Delhi.",
   },
   ctaBand: {
     eyebrow: "Start Your Project",

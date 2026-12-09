@@ -18,10 +18,10 @@ export const aboutContent = {
     title: "Why Dreamz was built.",
     paragraphs: [
       "Commercial workspace delivery across India has historically been fragmented. Developers and corporate tenants found themselves negotiating between furniture factories, freight logistics handlers, and temporary site laborers—with nobody owning the final result.",
-      "Dreamz was established to eliminate that friction [CONFIRM: founding story, year, founders]. Instead of manufacturing in-house, we built an agile, vendor-agnostic procurement and execution network. We specify the right products for how teams work, source from proven production lines, coordinate freight to the site, and deploy trained assembly crews to build every desk and chair.",
-      "Over 200+ projects later, our operating principle remains unchanged: the client brings the purpose and vision for the space; Dreamz takes full responsibility for delivering it on the floor.",
+      "Dreamz Interiors—led by Mr. Prasad Khulge and Mrs. Manjiri P. Khulge out of Chinchwad, Pune—was established to eliminate that friction. Instead of manufacturing in-house, we built an agile procurement and execution network covering cabin & MD tables, conference & boardroom tables, training tables, modular workstations, pedestals, storages, and lockers.",
+      "With 10,000+ workstations delivered and 5 Lakh+ sq. ft. furnished across Mumbai, Pune, Noida, New Delhi, Kolkata, Hyderabad, and Bengaluru, our operating principle remains unchanged: the client brings the purpose and vision for the space; Dreamz takes full responsibility for delivering it on the floor.",
     ],
-    confirmFlag: "[CONFIRM: founding story, year, founders]",
+    confirmFlag: "",
   },
   philosophy: {
     eyebrow: "The Philosophy",
@@ -97,13 +97,13 @@ export const aboutContent = {
   ] satisfies TeamPrinciple[],
   scale: {
     eyebrow: "Pan-India Scale",
-    title: "200+ projects delivered with zero excuses.",
+    title: "10,000+ workstations & 5 Lakh+ sq. ft. delivered.",
     description:
-      "From single-floor corporate headquarters in Bengaluru to multi-level developer spec suites in Mumbai and tech campuses in Delhi NCR, Dreamz deploys consistent execution standards nationwide.",
+      "From 14-floor institutional buildings in Navi Mumbai and 12-floor IT towers in Pune to multi-floor enterprise hubs across Noida, New Delhi, Kolkata, Hyderabad, and Bengaluru.",
     stats: [
-      { value: "200+", label: "Completed Projects" },
-      { value: "Pan-India", label: "Delivery Capabilities" },
-      { value: "3", label: "Core Solution Lines" },
+      { value: "10,000+", label: "Workstations Delivered" },
+      { value: "5 Lakh+", label: "Sq. Ft. Furnished" },
+      { value: "Pan-India", label: "7+ Major Metro Hubs" },
       { value: "1 Year", label: "Direct Warranty" },
     ],
   },

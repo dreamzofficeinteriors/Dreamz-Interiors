@@ -58,7 +58,7 @@ export default function PrivacyPage() {
               <section className="space-y-3">
                 <RevealTitle as="h2" className="font-heading text-xl font-bold text-charcoal">5. Contact Information</RevealTitle>
                 <p>
-                  For questions concerning this Privacy Policy or your stored information, please reach out to us at contact@dreamzworkspaces.com [CONFIRM].
+                  For questions concerning this Privacy Policy or your stored information, please reach out to us at dreamzinteriorspune@gmail.com.
                 </p>
               </section>
             </div>

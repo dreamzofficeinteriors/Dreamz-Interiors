@@ -71,30 +71,30 @@ export const solutionsData: SolutionDetail[] = [
     },
     whatsIncluded: {
       note: "Standard commercial packages configured to project floor plans and headcount.",
-      confirmFlag: "[CONFIRM: solution inclusions and typical timelines]",
+      confirmFlag: "",
       categories: [
         {
-          name: "Task & Executive Seating",
+          name: "Cabin, MD & Conference Tables",
+          items: [
+            "Executive MD tables, cabin tables & side credenzas tailored to room footprints",
+            "Conference & boardroom tables with concealed cable connectivity pop-ups",
+            "Compact round & collaborative meeting tables and multi-seat training tables",
+          ],
+        },
+        {
+          name: "Ergonomic Seating & Counters",
           items: [
             "Ergonomic mesh & upholstered task chairs with multi-lock synchro mechanisms",
-            "Executive leather and high-back seating with adjustable lumbar",
-            "Conference room chairs with auto-return swivel bases",
+            "Custom reception counters and institutional service counters",
+            "Breakout lounge seating, cafeteria tables, and acoustic booths",
           ],
         },
         {
-          name: "Meeting & Collaboration",
+          name: "Pedestals, Storages & Lockers",
           items: [
-            "Modular boardroom tables with built-in cable connectivity pop-ups",
-            "Acoustic phone booths and private focus pods",
-            "Casual collaborative high-tables with bar stools",
-          ],
-        },
-        {
-          name: "Breakout & Cafeteria",
-          items: [
-            "High-traffic cafeteria dining tables and stackable poly chairs",
-            "Soft seating modular sofas and lounge armchairs",
-            "Mobile whiteboards and acoustic partition screens",
+            "Lockable 2-drawer and 3-drawer mobile pedestals in laminate and metal finishes",
+            "Full-height storages, sliding cabinets, and glass-front display units",
+            "Employee storage lockers and departmental filing systems",
           ],
         },
       ],
@@ -136,7 +136,7 @@ export const solutionsData: SolutionDetail[] = [
       note: "Varies depending on total volume, custom fabric selections, and site readiness.",
       confirmFlag: "[CONFIRM: typical timeline for commercial furniture]",
     },
-    relatedProjectSlug: "fintech-hub-gurugram",
+    relatedProjectSlug: "al-monte-it-office-kharadi-pune",
     meta: {
       title: "Commercial Furniture Solutions | Dreamz",
       description:
@@ -175,30 +175,30 @@ export const solutionsData: SolutionDetail[] = [
     },
     whatsIncluded: {
       note: "Modular components engineered for repeated reconfiguration.",
-      confirmFlag: "[CONFIRM: exact modular components and specifications]",
+      confirmFlag: "",
       categories: [
         {
           name: "Workstation Configurations",
           items: [
-            "Linear back-to-back benching systems with shared central raceways",
-            "120-degree collaborative 3-person workstation clusters",
+            "Straight workstations with aluminium-frame soft board panels",
+            "Curvilinear workstations and 120-degree collaborative clusters",
             "Single executive and private pod desks with modesty screens",
           ],
         },
         {
-          name: "Screening & Acoustic Privacy",
+          name: "Partition & Divider Panels",
           items: [
-            "Fabric-wrapped pinnable acoustic divider screens",
-            "Frosted acrylic and acoustic PET felt modesty panels",
-            "Magnetic whiteboard clamp screens for agile workgroups",
+            "Acrylic panels, sandwich glass panels, and acoustic divider panels",
+            "Marker & soft board combination panels for agile project bays",
+            "Soft board & fabric-wrapped pinnable screens in custom colorways",
           ],
         },
         {
-          name: "Integrated Wire Management",
+          name: "Integrated Wire Management & Storage",
           items: [
-            "Under-desk metal cable trays with flip-open wire basket access",
-            "Vertical cable spines connecting floor grommets to raceways",
-            "Pre-routed switch plate mounting brackets for data and power",
+            "Under-desk metal cable trays with vertical cable spines",
+            "Pre-routed switch plate cut-outs for clean power and data lines",
+            "Matching 2-drawer and 3-drawer lockable pedestals",
           ],
         },
       ],
@@ -240,7 +240,7 @@ export const solutionsData: SolutionDetail[] = [
       note: "Timeline depends on linear run quantities and specialized surface finishes.",
       confirmFlag: "[CONFIRM: typical timeline for modular systems]",
     },
-    relatedProjectSlug: "tech-campus-bengaluru",
+    relatedProjectSlug: "antaya-it-building-balewadi-pune",
     meta: {
       title: "Modular Workstation Systems | Dreamz",
       description:
@@ -344,7 +344,7 @@ export const solutionsData: SolutionDetail[] = [
       note: "Structured along base-build handover dates and freight scheduling.",
       confirmFlag: "[CONFIRM: typical timeline for turnkey handover]",
     },
-    relatedProjectSlug: "developer-commercial-tower-mumbai",
+    relatedProjectSlug: "sprint-spaces-noida-kolkata",
     meta: {
       title: "Turnkey Workspace Solutions | Dreamz",
       description:

@@ -90,7 +90,7 @@ export function generateOrganizationSchema() {
     ],
     contactPoint: {
       "@type": "ContactPoint",
-      telephone: process.env.NEXT_PUBLIC_PHONE_NUMBER || "+91922954281",
+      telephone: process.env.NEXT_PUBLIC_PHONE_NUMBER || "+917498061700",
       contactType: "customer service",
       areaServed: "IN",
       availableLanguage: ["English", "Hindi"],

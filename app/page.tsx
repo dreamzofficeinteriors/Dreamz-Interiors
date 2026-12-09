@@ -122,7 +122,7 @@ export default function HomePage() {
       </Section>
 
       {/* 6. Featured Projects Pinned Horizontal Gallery */}
-      <PinnedHorizontalGallery projects={projectsData} />
+      <PinnedHorizontalGallery projects={projectsData.filter((p) => p.featured)} />
 
       {/* 7. Process Overview with Step Pinning and Swapping */}
       <PinnedProcess />

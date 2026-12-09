@@ -185,10 +185,10 @@ export default function PinnedHorizontalGallery({
                 Pan-India Reach
               </span>
               <h3 className="font-heading text-2xl font-bold text-paper">
-                200+ Projects Completed Across India
+                10,000+ Workstations &amp; 5 Lakh+ Sq. Ft. Delivered
               </h3>
               <p className="text-xs text-silver leading-relaxed">
-                From tech campuses in Bengaluru to commercial spec suites in Mumbai.
+                From 14-floor institutional towers in Navi Mumbai to multi-city IT &amp; coworking hubs in Pune, Noida, Kolkata, and Hyderabad.
               </p>
             </div>
             <div className="pt-6">

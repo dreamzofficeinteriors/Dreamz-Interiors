@@ -40,7 +40,7 @@ export default function StatBar({
                   duration: 1.6,
                   ease: "power2.out",
                   onUpdate: () => {
-                    el.innerText = `${Math.floor(countObj.val)}${suffix}`;
+                    el.innerText = `${Math.floor(countObj.val).toLocaleString("en-IN")}${suffix}`;
                   },
                 });
               }
